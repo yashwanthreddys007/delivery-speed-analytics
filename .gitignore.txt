@@ -1,0 +1,33 @@
+# Data files (too large for git)
+data/*.json
+data/*.csv
+data/*.parquet
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# AWS
+.aws/
+*.pem
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
